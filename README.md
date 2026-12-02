@@ -2,11 +2,13 @@
 
 <div align="center">
 
-<img src="./capy_1.jpg"
-     width="260"
-     height="260"
-     style="border-radius: 50%; border: 5px solid #22F7F7; object-fit: cover;"
-     alt="Capybara Jedi Master">
+<div style="display:inline-block; border:5px solid #22F7F7; border-radius:50%; padding:0;">
+  <img src="./capy_1.jpg"
+       width="260"
+       height="260"
+       style="border-radius:50%; display:block;"
+       alt="Capybara Jedi Master">
+</div>
 
 <br>
 
