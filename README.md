@@ -2,12 +2,17 @@
 
 <div align="center">
 
-<div style="display:inline-block; border:5px solid #22F7F7; border-radius:50%; padding:0;">
+<div style="position:relative; width:260px; height:260px; margin:0 auto;">
   <img src="./capy_1.jpg"
        width="260"
        height="260"
        style="border-radius:50%; display:block;"
        alt="Capybara Jedi Master">
+  <img src="https://svgshare.com/i/1aBc.svg"
+       width="260"
+       height="260"
+       style="position:absolute; top:0; left:0; pointer-events:none;"
+       alt="Blue ring frame">
 </div>
 
 <br>
