@@ -5,7 +5,7 @@
 <img src="./capy_1.jpg"
      width="260"
      height="260"
-     style="border-radius: 20px; border: 4px solid #22F7F7; box-shadow: 0 0 25px rgba(34, 247, 247, 0.5); object-fit: cover;"
+     style="border-radius: 50%; border: 5px solid #22F7F7; object-fit: cover;"
      alt="Capybara Jedi Master">
 
 <br>
