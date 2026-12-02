@@ -154,11 +154,6 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nemets87&theme=dark" 
-     alt="GitHub profile details" 
-     loading="lazy"
-     style="max-width:100%;">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nemets87&theme=dark" 
      alt="Repos per language" 
      loading="lazy"
@@ -166,6 +161,11 @@
 
 <img src="https://streak-stats.demolab.com/?user=Nemets87&theme=dark&background=1a120b&ring=FFB347&fire=22F7F7&currStreakLabel=FFB347&border=FFB347&border_radius=10" 
      alt="GitHub streak statistics" 
+     loading="lazy"
+     style="max-width:100%;">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nemets87&theme=dark" 
+     alt="GitHub profile details" 
      loading="lazy"
      style="max-width:100%;">
 
