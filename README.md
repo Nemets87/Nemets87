@@ -147,7 +147,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Nemets87&show_icons=true&theme=dark&bg_color=1a120b&title_color=d4af37&icon_color=22f7f7&text_color=ffffff&border_color=d4af37&border_radius=10&include_all_commits=true&count_private=true&cache_seconds=86400" 
+<img src="https://github-readme-stats.vercel.app/api?username=Nemets87&show_icons=true&theme=dark" 
      alt="GitHub statistics" 
      loading="lazy"
      style="max-width:100%;">
@@ -157,7 +157,7 @@
      loading="lazy"
      style="max-width:100%;">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nemets87&layout=compact&theme=dark&bg_color=1a120b&title_color=FFB347&text_color=ffffff&border_color=FFB347&border_radius=10&langs_count=8" 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nemets87&layout=compact&theme=dark" 
      alt="Top languages" 
      loading="lazy"
      style="max-width:100%;">
